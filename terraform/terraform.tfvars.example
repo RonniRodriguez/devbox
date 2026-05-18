@@ -1,0 +1,14 @@
+aws_region          = "us-west-2"
+environment         = "dev"
+instance_type       = "t3.large"
+root_volume_size_gb = 100
+
+# Restrict SSH to your office/VPN CIDR in production
+allowed_ssh_cidr_blocks = ["0.0.0.0/0"]
+
+enable_ssm = true
+
+# Set by CLI on create — do not edit manually
+# devbox_id     = "my-devbox"
+# engineer_name = "jane-doe"
+# public_key    = "ssh-ed25519 AAAA... devbox"

@@ -1,0 +1,30 @@
+# Devbox local state
+.devbox/
+.golden-ami-id
+packer/manifest.json
+terraform/modules/autostop/.build/
+*.tfstate
+*.tfstate.*
+*.auto.tfvars.json
+.terraform/
+.terraform.lock.hcl
+
+# Web
+web/node_modules/
+web/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
